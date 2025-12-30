@@ -1,0 +1,14 @@
+package com.jspider.methodovrriding;
+
+public class MainClass8 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		CreditCard cc=new CreditCard();
+		DebitCard dc=new DebitCard();
+		dc.swipe();
+		cc.swipe();
+
+	}
+
+}

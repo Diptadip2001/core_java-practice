@@ -1,0 +1,51 @@
+package com.jspider.inheritence;
+
+class SoftwareV1{
+	void v1() {
+		System.out.println("Version1");
+	}
+	void v2() {
+		System.out.println("Version2");
+	}
+	void v3() {
+		System.out.println("Version3");
+	}
+}
+class SoftwareV2 extends SoftwareV1{
+	void v4() {
+		System.out.println("Version4");
+	}
+	void v5() {
+		System.out.println("Version5");
+	}
+	void v6() {
+		System.out.println("Version6");
+	}
+}
+class SoftwareV3 extends SoftwareV2{
+	void v4() {
+		System.out.println("Version7");
+	}
+	void v5() {
+		System.out.println("Version8");
+	}
+	void v6() {
+		System.out.println("Version9");
+	}
+}
+
+public class MainClass3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+	SoftwareV3 ref=new SoftwareV3();
+	ref.v1();
+	ref.v2();
+	ref.v3();
+	ref.v4();
+	ref.v5();
+	ref.v6();
+
+	}
+
+}

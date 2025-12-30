@@ -1,0 +1,18 @@
+package com.jspider.singleton;
+
+import javax.swing.table.TableColumn;
+
+public class SingleTon2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		TableData t1=TableData.getTableData();
+		System.out.println(t1);
+		TableData t2=TableData.getTableData();
+		System.out.println(t2);
+		TableData t3=TableData.getTableData();
+		System.out.println(t3);
+
+	}
+
+}

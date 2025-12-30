@@ -1,0 +1,42 @@
+package com.jspiders.passingandresturningobjects;
+
+import java.util.Scanner;
+
+class Demo{
+	int pid;
+	int highestscore;
+	Demo(int pid,int highestscore){
+		this.pid=pid;
+		this.highestscore=highestscore;
+		
+	}
+}
+
+class playerRoster{
+	static void displayPlayerInfo(Demo p1) {
+		if(p1!=null) {
+		System.out.println("Player id is "+p1.pid);
+		System.out.println("Player id is "+p1.highestscore);
+		}
+	}
+	static Demo createPlayer() {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the player id");
+		int pid=sc.nextInt();
+		System.out.println("Enter the highest score");
+		int highest=sc.nextInt();
+		Demo s1=new Demo(pid,highest);
+		return s1;
+	}
+	
+}
+public class Player {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		Demo s1=playerRoster.createPlayer();
+		playerRoster.displayPlayerInfo(s1);
+	}
+
+}

@@ -1,0 +1,38 @@
+package com.jspiders.passingandresturningobjects;
+import java.util.Scanner;
+ class Demo1 {
+	int yop;
+	double cgpa;
+	Demo1(int yop,double cgpa){
+		this.yop=yop;
+		this.cgpa=cgpa;
+	}
+}
+ class Student1{
+	 static void displayStudentDetails(Demo1 s) {
+		 if(s!=null) {
+			 System.out.println("yop:"+s.yop);
+			 System.out.println("CGPA"+s.cgpa);
+		 }
+	 }
+	 static Demo1 createStudent() {
+		 Scanner sc=new Scanner(System.in);
+		 System.out.println("Enter passing year");
+		 int yop=sc.nextInt();
+		 System.out.println("Enter CGPA");
+		 double cgpa=sc.nextDouble();
+		 Demo1 s=new Demo1(yop,cgpa);
+		 return s;
+	 }
+
+
+public class Student{
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Demo s1=Student1.createStudent();
+		Student1.displayStudentDetails(s1);
+
+	}
+}
+
+}

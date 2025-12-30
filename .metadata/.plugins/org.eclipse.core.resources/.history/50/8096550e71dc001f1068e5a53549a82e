@@ -1,0 +1,41 @@
+package com.jspider.filehandling;
+
+import java.io.BufferedWriter;
+import java.io.FileWriter;
+import java.io.IOException;
+
+public class Program2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		BufferedWriter ref=null;
+		try {
+			ref=new BufferedWriter(new FileWriter("C:/Users/sahad/readme.txt"));
+			ref.write("Spring");
+			ref.newLine();
+			ref.write("Hibernate");
+			ref.newLine();
+			ref.write((int)97);
+			ref.newLine();
+			char ch[]= {'J','2','e','e'};
+			ref.write(ch);
+			ref.flush();
+			System.out.println("Write completed");
+			
+		}
+		catch(IOException e) {
+			e.printStackTrace();
+		}
+		finally {
+			try {
+				ref.close();
+			}
+			catch (IOException e) {
+				// TODO: handle exception
+				e.printStackTrace();
+			}
+		}
+
+	}
+
+}

@@ -1,0 +1,31 @@
+package JSpider;
+import java.util.Scanner;
+public class LinearSearch {
+	public static int linearSearch(int arr1[],int key) {
+		boolean found=false;
+		for(int i=0;i<arr1.length;i++) {
+			if(arr1[i]==key) {
+				found=true;
+				return i;
+				
+			}
+		}
+			return -1;
+		}
+		
+	
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("Enter the size the array");
+		int n=sc.nextInt();
+		int arr1[]= new int[n];
+		for(int i=0;i<arr1.length;i++) {
+			arr1[i]=sc.nextInt();
+		}
+		int key=sc.nextInt();
+		linearSearch(arr1, key);
+
+	}
+
+}

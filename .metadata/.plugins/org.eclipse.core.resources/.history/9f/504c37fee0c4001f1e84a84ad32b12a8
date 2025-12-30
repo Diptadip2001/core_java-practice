@@ -1,0 +1,26 @@
+package com.jspider.methodoverloading;
+
+class Irctc{
+	void search(int trainno) {
+		System.out.println("Train Details");
+	}
+	void search(String src,String dest) {
+		System.out.println("Route Details");
+	}
+	void search(String pnr) {
+		System.out.println("Journey Details");
+	}
+}
+public class MainClass1 {
+	
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Irctc ref=new Irctc();
+		ref.search(12345);
+		ref.search("Howrah","KSR");
+		ref.search("5rysby");
+
+	}
+
+}

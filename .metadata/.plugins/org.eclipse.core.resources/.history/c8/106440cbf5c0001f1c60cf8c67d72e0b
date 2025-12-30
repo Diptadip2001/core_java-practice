@@ -1,0 +1,10 @@
+package com.classwork;
+
+public class Zomato {
+	static void addTokart(food f) {
+		if(f!=null) {
+			System.out.println("Food Added");
+		}
+	}
+
+}

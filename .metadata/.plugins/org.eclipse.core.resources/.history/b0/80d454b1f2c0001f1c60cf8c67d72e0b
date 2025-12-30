@@ -1,0 +1,15 @@
+package com.classwork;
+
+class Product{
+	
+}
+class Cricket extends Product{
+	
+}
+class Ball extends Cricket{
+	
+}
+
+public class Product1 {
+
+}

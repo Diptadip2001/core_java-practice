@@ -1,0 +1,34 @@
+package com.jspider.filehandling;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+
+public class Program3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		PrintWriter ref=null;
+		try {
+			ref=new PrintWriter("C:/Users/sahad/Sample.txt");
+			ref.println("Jspiders");
+			ref.println("Qspiders");
+			ref.println("Pyspiders");
+			ref.print("Java"+" ");
+			ref.print("SQL");
+			ref.println(" ");
+			ref.println(65);
+			ref.flush();
+			System.out.println("Write completed");
+			
+		}
+		catch (IOException e) {
+			// TODO: handle exception
+			e.printStackTrace();
+		}
+		finally {
+			ref.close();
+		}
+
+	}
+
+}

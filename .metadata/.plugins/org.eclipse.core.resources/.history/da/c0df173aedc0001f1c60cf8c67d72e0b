@@ -1,0 +1,27 @@
+package com.classwork;
+
+class A{
+	void test() {
+		System.out.println("Executing test()...");
+	}
+}
+class B extends A{
+	void disp() {
+		System.out.println("Executing disp()...");
+	}
+}
+class C extends B{
+	void play() {
+		System.out.println("Executing play()...");
+	}
+}
+public class UpCasting4 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		A obj=new C();
+		obj.test();
+
+	}
+
+}

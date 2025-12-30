@@ -1,0 +1,14 @@
+package com.classwork;
+
+public class Main2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Ball b=new Ball();
+		Amazon.addTokart(b);
+		Cricket c=new Cricket();
+		Amazon.addTokart(c);
+
+	}
+
+}

@@ -1,0 +1,28 @@
+package com.classwork;
+
+class Alpha{
+	void test() {
+		System.out.println("Executing test()...");
+	}
+}
+class Beta extends Alpha{
+	void disp() {
+		System.out.println("Executig disp()...");
+	}
+}
+
+
+public class Upcasting2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Beta ref=new Beta();
+		ref.test();
+		ref.disp();
+		Alpha obj=ref;
+		obj.test();
+		obj.disp();///we can't access child method
+
+	}
+
+}

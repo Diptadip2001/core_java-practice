@@ -1,0 +1,5 @@
+package com.jspider.singleton;
+
+public class TableData {
+
+}

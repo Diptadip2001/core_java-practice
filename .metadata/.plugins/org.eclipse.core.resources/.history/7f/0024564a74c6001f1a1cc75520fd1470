@@ -1,0 +1,13 @@
+package com.jspider.methodovrriding;
+
+public class MainClass11 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FrontEndDeveloper fd=new FrontEndDeveloper();
+		BackendDeveloper bd=new BackendDeveloper();
+		Manager.assignTask(fd);
+		Manager.assignTask(bd);
+	}
+
+}

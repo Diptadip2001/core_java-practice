@@ -1,0 +1,11 @@
+package com.classwork;
+
+public class Amazon {
+
+	static void addTokart(Product p) {
+		if(p!=null) {
+			System.out.println("Product added..");
+		}
+	}
+
+}

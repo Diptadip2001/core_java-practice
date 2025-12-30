@@ -1,0 +1,56 @@
+
+Mar 07, 2025 19:40:23.70 NEW SESSION
+Mar 07, 2025 19:40:23.73 [7500:11216:0307/194023.705:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:40:24.04 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 07, 2025 19:40:24.04 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Mar 07, 2025 19:40:47.27 [7500:11216:0307/194047.277:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:41:46.07 [7500:11216:0307/194146.075:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:43:25.85 [7500:11216:0307/194325.858:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:46:43.55 [7500:11216:0307/194643.555:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:51:12.06 [7500:10596:0307/195112.069:ERROR:federated_auth_request_impl.cc(1599)] 
+Mar 07, 2025 19:51:12.07 2
+Mar 07, 2025 19:51:12.07 
+Mar 07, 2025 19:52:10.76 [7500:11216:0307/195210.762:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:52:58.68 [7500:10596:0307/195258.687:ERROR:federated_auth_request_impl.cc(1599)] 
+Mar 07, 2025 19:52:58.68 2
+Mar 07, 2025 19:52:58.68 
+Mar 07, 2025 19:57:21.75 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 07, 2025 19:57:21.75 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Mar 07, 2025 19:57:21.83 [14308:2436:0307/195721.833:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:57:47.81 [14308:2436:0307/195747.811:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 19:58:30.04 [14308:2436:0307/195830.040:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 20:00:15.00 [14308:2436:0307/200015.004:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 20:01:41.39 [14308:1352:0307/200141.396:ERROR:federated_auth_request_impl.cc(1599)] 
+Mar 07, 2025 20:01:41.39 2
+Mar 07, 2025 20:01:41.39 
+Mar 07, 2025 20:03:11.07 [14308:2436:0307/200311.077:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 20:05:42.96 [14308:1352:0307/200542.964:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost
+
+Mar 07, 2025 23:36:53.12 NEW SESSION
+Mar 07, 2025 23:36:53.17 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 07, 2025 23:36:53.17 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Mar 07, 2025 23:36:53.17 [18060:19084:0307/233653.123:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 23:37:17.98 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 07, 2025 23:37:17.98 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Mar 07, 2025 23:37:18.07 [18776:7108:0307/233718.076:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 23:37:46.53 [18776:7108:0307/233746.531:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 23:38:46.47 [18776:7108:0307/233846.473:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 23:40:08.99 [18776:7108:0307/234008.997:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 07, 2025 23:42:39.72 [18776:12856:0307/234239.725:ERROR:new_tab_page_handler.cc(1341)] NewTabPage loaded into a non-browser-tab context
+
+Mar 13, 2025 22:50:31.75 NEW SESSION
+Mar 13, 2025 22:50:31.76 [9776:5604:0313/225031.754:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2025 22:50:32.25 Created TensorFlow Lite XNNPACK delegate for CPU.
+Mar 13, 2025 22:50:32.25 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Mar 13, 2025 22:50:52.36 [9776:5604:0313/225052.363:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2025 22:51:52.38 [9776:5604:0313/225152.381:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2025 22:53:40.67 [9776:5604:0313/225340.676:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2025 22:56:30.97 [9776:5604:0313/225630.976:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2025 23:03:25.98 [9776:5604:0313/230325.980:ERROR:registration_request.cc(291)] Registration response error message: DEPRECATED_ENDPOINT
+Mar 13, 2025 23:58:38.22 [9776:5604:0313/235838.229:ERROR:connection_factory_impl.cc(483)] ConnectionHandler failed with net error: -2
+Mar 14, 2025 24:30:07.88 [9776:6228:0314/003007.880:ERROR:get_updates_processor.cc(266)] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_NAME_NOT_RESOLVED)
+Mar 14, 2025 24:36:11.80 [9776:6640:0314/003611.805:ERROR:CONSOLE(0)] "[Report Only] Refused to frame 'https://ogs.google.com/' because an ancestor violates the following Content Security Policy directive: "frame-ancestors 'self'".
+Mar 14, 2025 24:36:11.80 ", source:  (0)
+Mar 14, 2025 24:36:11.80 [9776:6640:0314/003611.805:ERROR:CONSOLE(0)] "[Report Only] Refused to frame 'https://ogs.google.com/' because an ancestor violates the following Content Security Policy directive: "frame-ancestors 'self'".
+Mar 14, 2025 24:36:11.81 ", source:  (0)
+Mar 14, 2025 24:51:45.90 [9776:6640:0314/005145.903:ERROR:interface_endpoint_client.cc(725)] Message 0 rejected by interface blink.mojom.WidgetHost

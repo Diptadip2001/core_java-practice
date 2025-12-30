@@ -1,0 +1,31 @@
+package com.mycode;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class Occurence {
+
+    public static void occurenceOfString(String str) {
+        LinkedHashMap<String, Integer> h1 = new LinkedHashMap<>();
+        String str1[] = str.split(" ");
+        
+        // Count occurrences of each word
+        for (String ch : str1) {
+            if (h1.containsKey(ch)) {
+                h1.put(ch, h1.get(ch) + 1);
+            } else {
+                h1.put(ch, 1);
+            }
+        }
+
+        // Print occurrences
+        for (Map.Entry<String, Integer> entry : h1.entrySet()) {
+            System.out.println(entry.getKey() + ", " + entry.getValue());
+        }
+    }
+
+    public static void main(String[] args) {
+        String s = "I love love india I respect";
+        occurenceOfString(s);
+    }
+}

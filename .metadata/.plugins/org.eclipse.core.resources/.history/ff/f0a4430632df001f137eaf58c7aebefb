@@ -1,0 +1,40 @@
+package com.classwork;
+
+class Demo1{
+	int x=10;
+	void test() {
+		System.out.println("A");
+		System.out.println("B");
+		System.out.println("C");
+	}
+}
+class Sample1 extends Demo1{
+	int x=20;
+	void play() {
+		int x=30;
+		System.out.println("D");
+		System.out.println("E");
+		System.out.println("F");
+		System.out.println(this.x);
+		System.out.println(super.x);
+	}
+	void test() {
+		super.test();
+		System.out.println("D");
+		System.out.println("E");
+		System.out.println("F");
+		System.out.println(this.x);
+		System.out.println(super.x);
+	}
+}
+public class Thiskeyword {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Sample1 s=new Sample1();
+		s.test();
+		s.play();
+
+	}
+
+}

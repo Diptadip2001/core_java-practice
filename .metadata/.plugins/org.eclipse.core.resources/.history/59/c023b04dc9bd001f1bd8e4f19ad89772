@@ -1,0 +1,29 @@
+package com.jspider.inheritence;
+
+class Whatsapp1{
+	void message() {
+		System.out.println("Send/receive message");
+	}
+}
+class Whatsapp2 extends Whatsapp1{
+	void call() {
+		System.out.println("Audio/Video Calls");
+	}
+}
+class Whatsapp3 extends Whatsapp2{
+	void status() {
+		System.out.println("Post/View Status");
+	}
+}
+
+
+public class MainClass2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Whatsapp3 obj= new Whatsapp3();
+		obj.status();
+
+	}
+
+}

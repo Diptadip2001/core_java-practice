@@ -1,0 +1,27 @@
+package com.classwork;
+
+
+class Delta{
+	int a=10;
+	void run() {
+		System.out.println("Executing run()...");
+	}
+}
+class Example extends Delta{
+	int b=20;
+	void send() {
+		System.out.println("Sending()....");
+	}
+}
+
+public class UpCasting3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Delta obj=new Example();
+		System.out.println(obj.a);
+		obj.run();
+
+	}
+
+}
